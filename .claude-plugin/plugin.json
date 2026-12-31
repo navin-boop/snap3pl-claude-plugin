@@ -1,0 +1,24 @@
+{
+  "name": "snap3pl",
+  "displayName": "Snap3PL",
+  "version": "1.0.0",
+  "description": "Ask about your Snap3PL orders, stock, tracking, inbound shipments and returns, and compare carrier rates. Claude can also ask for labels or order changes, which you approve in Snap3PL first.",
+  "author": {
+    "name": "Snap3PL",
+    "email": "support@snap3pl.com",
+    "url": "https://snap3pl.com"
+  },
+  "homepage": "https://snap3pl.com",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://snap3pl.com/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "3pl",
+    "fulfillment",
+    "shipping",
+    "inventory",
+    "ecommerce",
+    "orders",
+    "tracking"
+  ]
+}

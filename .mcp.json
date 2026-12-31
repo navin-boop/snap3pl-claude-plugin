@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snap3pl": {
+      "type": "http",
+      "url": "https://api.snap3pl.com/mcp"
+    }
+  }
+}
